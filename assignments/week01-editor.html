@@ -3,82 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Code Editor Assignment</title>
+    <title>Week 01 — Code Editor | My Portfolio</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
 <header>
-    <h1>Code Editor Setup</h1>
+    <h1>Code Editor</h1>
     <nav>
         <a href="../index.html">Home</a>
         <a href="../about.html">About</a>
         <a href="week01-git.html">Git and GitHub</a>
-        <a href="week01-editor.html">Code Editor</a>
+        <a href="week01-editor.html" class="active">Code Editor</a>
         <a href="week02-website.html">My Website</a>
         <a href="../public-speaking.html">Public Speaking</a>
     </nav>
 </header>
 
 <main>
-    <h2>Assignment Summary</h2>
-    <p>
-        This task involved setting up Visual Studio Code as my
-        code editor and learning how to use its features to
-        develop and manage my portfolio website.
-    </p>
 
-    <h2>What I Did</h2>
-    <ol>
-        <li>Opened Visual Studio Code on my computer.</li>
-        <li>Opened my cloned GitHub repository folder.</li>
-        <li>Used the integrated terminal to run commands.</li>
-        <li>Created and edited HTML and CSS files.</li>
-        <li>Used Live Server to preview my website in a browser.</li>
-    </ol>
+    <section>
+        <h2>The assignment</h2>
+        <p>
+            Install a code editor (Visual Studio Code), open my repository
+            folder in it, add a live preview extension, use the built-in
+            terminal for Git commands, and make at least one commit from the
+            Source Control panel instead of the terminal.
+        </p>
+    </section>
 
-    <h2>Why I Chose Visual Studio Code</h2>
-    <p>
-        I chose Visual Studio Code because it is a code editor
-        that supports different programming languages and provides
-        useful tools for software development.
-        as i have used it in several programming language like c++ and python.
-    </p>
+    <section>
+        <h2>What I did</h2>
 
-    <h2>Extensions Used</h2>
-    <p>
-        Live Server helps me run and preview my website locally
-        in a web browser while developing it.
-    </p>
+        <h3>Step 1 — Installed Visual Studio Code</h3>
+        <p>
+            I installed Visual Studio Code from
+            <a href="https://code.visualstudio.com/">code.visualstudio.com</a>
+            using the default installation options.
+        </p>
 
-    <h2>Integrated Terminal</h2>
-    <p>
-        The integrated terminal allows me to execute commands
-        without leaving Visual Studio Code. I used it to work
-        with Git and manage my project.
-    </p>
+        <h3>Step 2 — Opened my repository folder</h3>
+        <p>
+            I opened VS Code, chose <strong>File → Open Folder</strong>, and
+            selected my <code>UmurerwaAnneChristella.github.io</code> folder so the
+            Explorer panel showed all my project files.
+        </p>
 
-    <h2>Problems and Solutions</h2>
-    <p>
-        During setup, I initially had a problem working inside
-        a folder that was not properly cloned from GitHub.
-        I solved this by renaming the old folder and cloning
-        the repository again into a new folder.
-    </p>
+        <h3>Step 3 — Checked my existing extensions</h3>
+        <p>
+            I did not install or add any extensions for this assignment.
+            I had already set up the extensions I use before starting it.
+        </p>
+        <ul>
+            <li>
+                <strong>Live Server</strong> — already available in my VS Code
+                setup; I used it to preview the website while working.
+            </li>
+        </ul>
 
-    <h2>What I Learned</h2>
-    <p>
-        I learned how to organize website files, edit source code,
-        use the integrated terminal and preview a website using
-        Live Server.
-    </p>
+        <h3>Step 4 — Used the built-in terminal for Git commands</h3>
+        <p>
+            I opened the integrated terminal with
+            <strong>Terminal → New Terminal</strong> and ran my Git commands
+            from inside the project folder:
+        </p>
+        <pre><code>git status
+git add .
+git commit -m "Add code editor setup page"</code></pre>
 
-    <h2>Evidence</h2>
-    <p>
-        Screenshots of my VS Code workspace, project files,
-        integrated terminal and Live Server preview will be
-        added here.
-    </p>
+        <h3>Step 5 — Made a commit from the Source Control panel</h3>
+        <p>
+            I also made a commit without the terminal. I clicked the
+            <strong>Source Control</strong> icon in the sidebar, staged my
+            changes with the <strong>+</strong> button, typed a commit message,
+            and clicked the commit checkmark. This proved I can commit from the
+            editor's interface as the assignment requires.
+        </p>
+
+        <h3>Step 6 — Previewed the site with Live Server</h3>
+        <p>
+            I right-clicked <code>index.html</code> and chose
+            <strong>Open with Live Server</strong>. The site opened in my
+            browser and refreshed automatically whenever I saved a file.
+        </p>
+        <figure>
+            <img src="../images/assignments/vscode-workspace.png"
+                 alt="VS Code workspace with my portfolio folder open and Live Server running">
+            <figcaption>Figure 1 — My VS Code workspace with the site open.</figcaption>
+        </figure>
+    </section>
+
+    <section>
+        <h2>Problems encountered</h2>
+        <p>
+            I did not encounter any problems while setting up and using
+            Visual Studio Code for this assignment.
+        </p>
+    </section>
+
+    <section>
+        <h2>What I learned</h2>
+        <p>
+            I learned how to organise a project inside VS Code and how the
+            Explorer, integrated terminal and Source Control panel work
+            together. Live Server made previewing my HTML and CSS much faster
+            than refreshing the browser manually. Committing from the Source
+            Control panel also showed me that Git is not only a terminal tool —
+            the editor gives the same workflow through buttons.
+        </p>
+    </section>
+
+    <section>
+        <h2>Files and references</h2>
+        <ul>
+            <li>Editor: Visual Studio Code — <a href="https://code.visualstudio.com/">code.visualstudio.com</a></li>
+            <li>Extensions: None installed or added for this assignment; I used my existing Live Server setup.</li>
+            <li>Documentation reference: <a href="https://code.visualstudio.com/docs">Official Visual Studio Code documentation</a>.</li>
+        </ul>
+    </section>
 
 </main>
 

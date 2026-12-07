@@ -12,6 +12,16 @@ body {
     line-height: 1.6;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #142d4e;
+}
+
 /* 2. Header styling */
 header {
     background-color: #142d4e;
@@ -42,6 +52,12 @@ nav a:hover {
     color: #f4c95d;
 }
 
+nav a.active {
+    color: #f4c95d;
+    border-bottom: 2px solid #f4c95d;
+    padding-bottom: 2px;
+}
+
 /* 4. Main content */
 main {
     max-width: 900px;
@@ -57,8 +73,99 @@ main h2 {
     margin-bottom: 20px;
 }
 
+main h3 {
+    color: #142d4e;
+    margin: 20px 0 10px;
+    font-size: 1.05rem;
+}
+
 main p {
     margin-bottom: 15px;
+}
+
+main ul,
+main ol {
+    margin: 0 0 20px 30px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+main section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e6edf5;
+}
+
+main section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Code blocks */
+pre {
+    background-color: #1e1e1e;
+    color: #eaeaea;
+    border-left: 4px solid #f4c95d;
+    margin-bottom: 15px;
+    padding: 14px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+code {
+    font-family: "Consolas", "Courier New", monospace;
+}
+
+p code,
+li code,
+td code {
+    background-color: #eef3f8;
+    color: #142d4e;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+/* Figures with captions */
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figure img {
+    margin: 0 auto 8px;
+    border-radius: 6px;
+    border: 1px solid #dde5ee;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    color: #666;
+    font-style: italic;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid #dde5ee;
+}
+
+th {
+    background-color: #eef3f8;
+    color: #142d4e;
 }
 
 /* 5. Footer */
@@ -80,5 +187,94 @@ footer {
     main {
         margin: 20px;
         padding: 20px;
+    }
+}
+
+
+.hero-photo img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #142d4e;
+    background: #fff;
+    display: block;
+}
+
+.photo-caption {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: #555;
+    font-style: italic;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+    }
+    .hero-text,
+    .hero-photo {
+        flex: 1 1 auto;
+    }
+}
+/* 7. Home page: two side-by-side divisions */
+.hero {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-text {
+    flex: 2 1 0;
+}
+
+.hero-text h2 {
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.hero-photo {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-photo img {
+    width: 100%;
+    max-width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #555;
+    font-style: italic;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+    }
+    .hero-text,
+    .hero-photo {
+        flex: 1 1 auto;
+    }
+    .hero-photo img {
+        max-width: 260px;
+        height: 260px;
     }
 }
